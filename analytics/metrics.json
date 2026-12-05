@@ -2,7 +2,7 @@
   "repository": "luanacvieira/poc-task-manager-herooffer-ghc",
   "referenceBranch": "master",
   "timestamps": {
-    "generated": "2026-12-04T03:36:51.073Z"
+    "generated": "2026-12-05T11:15:01.207Z"
   },
   "coverage": {
     "historyPoints": 1,
@@ -22,7 +22,7 @@
     }
   },
   "workflowPerformance": {
-    "avgSec": 6491702.7,
+    "avgSec": 10852839.3,
     "p95Sec": 19665109,
     "count": 20
   },
